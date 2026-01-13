@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Développer du Contenu Numérique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .slide {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+        .slide.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .nav-dot {
+            transition: all 0.3s;
+        }
+        .nav-dot.active {
+            background-color: #3b82f6;
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-5xl">
+        <!-- En-tête -->
+        <header class="bg-white rounded-lg shadow-lg p-6 mb-8">
+            <h1 class="text-4xl font-bold text-blue-900 mb-2">Partie 2 : Développer du Contenu Numérique</h1>
+            <p class="text-gray-600">Culture et Techniques Avancées du Numérique</p>
+        </header>
+
+        <!-- Conteneur des slides -->
+        <div class="bg-white rounded-lg shadow-xl p-8 mb-6 min-h-[500px]">
+            <!-- Slide 1: Page de titre -->
+            <div class="slide active" id="slide-1">
+                <div class="text-center py-16">
+                    <div class="inline-block p-4 bg-blue-100 rounded-full mb-6">
+                        <svg class="w-24 h-24 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                    </div>
+                    <h2 class="text-5xl font-bold text-blue-900 mb-4">Développer du Contenu Numérique</h2>
+                    <p class="text-xl text-gray-600 mb-8">Chapitre 1 & 2</p>
+                    <div class="space-y-2">
+                        <p class="text-lg text-gray-700">✓ Fondamentaux de création du contenu numérique</p>
+                        <p class="text-lg text-gray-700">✓ Créer un document avec Microsoft Word</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Chapitre 1 - Introduction -->
+            <div class="slide" id="slide-2">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Chapitre 1 : Définir les Fondamentaux</h2>
+                <div class="space-y-6">
+                    <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded">
+                        <h3 class="text-xl font-bold text-blue-900 mb-3">🎯 Objectif</h3>
+                        <p class="text-gray-700">Comprendre les bases de la création de contenu numérique et les outils associés.</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-lg">
+                            <h4 class="font-bold text-green-900 mb-2">📝 Documents Textuels</h4>
+                            <p class="text-sm text-gray-700">Traitement de texte, présentation, pages web, cartes conceptuelles</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-lg">
+                            <h4 class="font-bold text-purple-900 mb-2">🎨 Documents Multimédias</h4>
+                            <p class="text-sm text-gray-700">Images, sons, vidéos, animations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Types de documents -->
+            <div class="slide" id="slide-3">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Développer du Contenu Numérique</h2>
+                <div class="space-y-4">
+                    <div class="bg-white border-2 border-blue-200 rounded-lg p-6 hover:shadow-lg transition">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">📄 Création de Documents Textuels</h3>
+                        <ul class="list-disc list-inside space-y-2 text-gray-700">
+                            <li>Produire des documents à contenu textuel</li>
+                            <li>Communiquer des idées efficacement</li>
+                            <li>Rendre compte et valoriser ses travaux</li>
+                        </ul>
+                        <p class="text-sm text-gray-600 mt-3">Outils : Traitement de texte, présentation, création de pages web, cartes conceptuelles</p>
+                    </div>
+
+                    <div class="bg-white border-2 border-purple-200 rounded-lg p-6 hover:shadow-lg transition">
+                        <h3 class="text-xl font-bold text-purple-800 mb-3">🎬 Création de Documents Visuels et Sonores</h3>
+                        <ul class="list-disc list-inside space-y-2 text-gray-700">
+                            <li>Développer des documents multimédias</li>
+                            <li>Créer ses propres productions</li>
+                            <li>Enrichir ses créations textuelles</li>
+                        </ul>
+                        <p class="text-sm text-gray-600 mt-3">Outils : Capture et édition d'image/son/vidéo/animation</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Logiciels de traitement de texte -->
+            <div class="slide" id="slide-4">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Logiciels de Traitement de Texte</h2>
+                <div class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-blue-500 text-white p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-2">💰 Microsoft Word</h3>
+                            <p class="text-sm mb-2">Windows et Mac OS</p>
+                            <span class="inline-block bg-blue-700 px-3 py-1 rounded text-xs">Payant</span>
+                        </div>
+                        <div class="bg-green-500 text-white p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-2">🆓 OpenOffice.org Writer</h3>
+                            <p class="text-sm mb-2">Tous systèmes d'exploitation</p>
+                            <span class="inline-block bg-green-700 px-3 py-1 rounded text-xs">Gratuit</span>
+                        </div>
+                        <div class="bg-orange-500 text-white p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-2">🆓 Abiword</h3>
+                            <p class="text-sm mb-2">Tous systèmes d'exploitation</p>
+                            <span class="inline-block bg-orange-700 px-3 py-1 rounded text-xs">Gratuit</span>
+                        </div>
+                        <div class="bg-purple-500 text-white p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-2">🆓 LibreOffice</h3>
+                            <p class="text-sm mb-2">Logiciel libre</p>
+                            <span class="inline-block bg-purple-700 px-3 py-1 rounded text-xs">Gratuit & Open Source</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Chapitre 2 - Introduction Word -->
+            <div class="slide" id="slide-5">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Chapitre 2 : Créer un Document avec Word</h2>
+                <div class="space-y-6">
+                    <div class="bg-gradient-to-r from-blue-500 to-blue-700 text-white p-8 rounded-lg">
+                        <h3 class="text-2xl font-bold mb-3">Microsoft Word</h3>
+                        <p class="text-lg">Le logiciel phare de la suite Bureautique Microsoft Office</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-white border-2 border-gray-200 p-4 rounded-lg text-center">
+                            <div class="text-4xl mb-2">📝</div>
+                            <p class="font-semibold">Lettres</p>
+                        </div>
+                        <div class="bg-white border-2 border-gray-200 p-4 rounded-lg text-center">
+                            <div class="text-4xl mb-2">📄</div>
+                            <p class="font-semibold">CV</p>
+                        </div>
+                        <div class="bg-white border-2 border-gray-200 p-4 rounded-lg text-center">
+                            <div class="text-4xl mb-2">📊</div>
+                            <p class="font-semibold">Rapports</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-center text-gray-700 text-lg">L'un des logiciels les plus utilisés dans le monde pour rédiger tous types de documents texte</p>
+                </div>
+            </div>
+
+            <!-- Slide 6: Créer un nouveau document -->
+            <div class="slide" id="slide-6">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Créer un Nouveau Document</h2>
+                <div class="space-y-6">
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-blue-900 mb-4">📋 Étapes de création</h3>
+                        <ol class="space-y-3">
+                            <li class="flex items-start">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-blue-500 text-white rounded-full mr-3 flex-shrink-0">1</span>
+                                <span class="text-gray-700">Cliquez sur l'onglet <strong>Fichier</strong></span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-blue-500 text-white rounded-full mr-3 flex-shrink-0">2</span>
+                                <span class="text-gray-700">Cliquez sur <strong>Nouveau</strong></span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-blue-500 text-white rounded-full mr-3 flex-shrink-0">3</span>
+                                <span class="text-gray-700">Dans la zone "Rechercher des modèles en ligne", tapez le type de document souhaité et appuyez sur <strong>Entrée</strong></span>
+                            </li>
+                        </ol>
+                    </div>
+                    
+                    <div class="bg-green-50 border-l-4 border-green-500 p-4">
+                        <p class="text-green-900"><strong>💡 Astuce :</strong> Vous pouvez partir d'un document vierge ou utiliser un modèle prédéfini pour gagner du temps.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Mise en forme du texte -->
+            <div class="slide" id="slide-7">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Ajouter et Mettre en Forme du Texte</h2>
+                <div class="space-y-6">
+                    <div class="bg-gray-50 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-3">📝 Définition</h3>
+                        <p class="text-gray-700">Mettre en forme un texte, c'est appliquer des règles de présentation pour donner une forme particulière à ce texte.</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-white border-2 border-blue-200 p-4 rounded-lg">
+                            <h4 class="font-bold text-blue-800 mb-3">✏️ Ajouter du texte</h4>
+                            <ul class="list-disc list-inside space-y-1 text-sm text-gray-700">
+                                <li>Positionnez le curseur</li>
+                                <li>Entrez votre texte</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white border-2 border-purple-200 p-4 rounded-lg">
+                            <h4 class="font-bold text-purple-800 mb-3">🎨 Mettre en forme</h4>
+                            <ul class="list-disc list-inside space-y-1 text-sm text-gray-700">
+                                <li>Sélectionnez le texte</li>
+                                <li>Choisissez une option :</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded font-bold">Gras</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded italic">Italique</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded">• Puces</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded">1. Numérotation</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Insérer tableaux et illustrations -->
+            <div class="slide" id="slide-8">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Insérer Tableaux et Illustrations</h2>
+                <div class="space-y-4">
+                    <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4 mb-4">
+                        <p class="text-yellow-900"><strong>📍 Étape 1 :</strong> Sélectionnez l'onglet <strong>Insertion</strong></p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-3">
+                        <div class="bg-white border border-gray-300 p-4 rounded hover:shadow-md transition">
+                            <h4 class="font-bold text-gray-800 mb-2">📊 Tableaux</h4>
+                            <p class="text-sm text-gray-600">Survolez pour sélectionner la taille, puis cliquez</p>
+                        </div>
+                        <div class="bg-white border border-gray-300 p-4 rounded hover:shadow-md transition">
+                            <h4 class="font-bold text-gray-800 mb-2">🖼️ Images</h4>
+                            <p class="text-sm text-gray-600">Recherchez et insérez depuis votre ordinateur</p>
+                        </div>
+                        <div class="bg-white border border-gray-300 p-4 rounded hover:shadow-md transition">
+                            <h4 class="font-bold text-gray-800 mb-2">🌐 Images en ligne</h4>
+                            <p class="text-sm text-gray-600">Recherchez et insérez depuis Internet</p>
+                        </div>
+                        <div class="bg-white border border-gray-300 p-4 rounded hover:shadow-md transition">
+                            <h4 class="font-bold text-gray-800 mb-2">⭕ Formes</h4>
+                            <p class="text-sm text-gray-600">Sélectionnez dans le menu déroulant</p>
+                        </div>
+                        <div class="bg-white border border-gray-300 p-4 rounded hover:shadow-md transition">
+                            <h4 class="font-bold text-gray-800 mb-2">🎯 Icônes</h4>
+                            <p class="text-sm text-gray-600">Choisissez parmi la bibliothèque</p>
+                        </div>
+                        <div class="bg-white border border-gray-300 p-4 rounded hover:shadow-md transition">
+                            <h4 class="font-bold text-gray-800 mb-2">📈 Graphiques</h4>
+                            <p class="text-sm text-gray-600">SmartArt, graphiques de données</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Copier la mise en forme -->
+            <div class="slide" id="slide-9">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Copier la Mise en Forme</h2>
+                <div class="space-y-6">
+                    <div class="bg-gradient-to-r from-blue-100 to-blue-200 p-6 rounded-lg">
+                        <p class="text-lg text-gray-800 mb-4">🎨 Gagnez du temps en reproduisant rapidement la mise en forme d'un texte vers un autre !</p>
+                    </div>
+                    
+                    <div class="bg-white border-2 border-blue-300 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold mb-4 text-blue-900">📋 Étapes</h3>
+                        <ol class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="inline-flex items-center justify-center w-10 h-10 bg-blue-500 text-white rounded-full mr-4 flex-shrink-0 font-bold">1</span>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Sélectionnez le texte source</p>
+                                    <p class="text-sm text-gray-600">Le texte dont vous voulez copier la mise en forme</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="inline-flex items-center justify-center w-10 h-10 bg-blue-500 text-white rounded-full mr-4 flex-shrink-0 font-bold">2</span>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Cliquez sur "Reproduire la mise en forme"</p>
+                                    <p class="text-sm text-gray-600">Icône en forme de pinceau dans l'onglet Accueil</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="inline-flex items-center justify-center w-10 h-10 bg-blue-500 text-white rounded-full mr-4 flex-shrink-0 font-bold">3</span>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Sélectionnez le texte cible</p>
+                                    <p class="text-sm text-gray-600">Le texte auquel appliquer la mise en forme</p>
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Interligne -->
+            <div class="slide" id="slide-10">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Modifier l'Interligne</h2>
+                <div class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-green-50 border-2 border-green-300 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold text-green-900 mb-3">📄 Pour tout le document</h3>
+                            <ol class="space-y-2 text-sm text-gray-700">
+                                <li>1️⃣ Sélectionnez tous les paragraphes</li>
+                                <li>2️⃣ <strong>Accueil</strong> → Interligne et espacement</li>
+                                <li>3️⃣ Choisissez l'espacement souhaité</li>
+                            </ol>
+                            <div class="mt-4 p-3 bg-white rounded">
+                                <p class="text-xs text-gray-600">Exemple : 1,0 / 1,15 / 1,5 / 2,0</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-purple-50 border-2 border-purple-300 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold text-purple-900 mb-3">📝 Pour une partie</h3>
+                            <ol class="space-y-2 text-sm text-gray-700">
+                                <li>1️⃣ Sélectionnez les paragraphes concernés</li>
+                                <li>2️⃣ <strong>Accueil</strong> → Interligne et espacement</li>
+                                <li>3️⃣ Appliquez l'espacement voulu</li>
+                            </ol>
+                            <div class="mt-4 p-3 bg-white rounded">
+                                <p class="text-xs text-gray-600">Seuls les paragraphes sélectionnés sont modifiés</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-blue-50 border-l-4 border-blue-500 p-4">
+                        <p class="text-blue-900"><strong>💡 Conseil :</strong> Un interligne de 1,5 facilite la lecture des documents longs.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Listes -->
+            <div class="slide" id="slide-11">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Créer des Listes</h2>
+                <div class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-white border-2 border-orange-300 p-5 rounded-lg">
+                            <h3 class="text-lg font-bold text-orange-900 mb-3">• Liste à Puces</h3>
+                            <div class="bg-orange-50 p-4 rounded mb-3">
+                                <p class="text-sm mb-2">Tapez <strong>*</strong> + espace + texte</p>
+                                <p class="text-sm">Puis appuyez sur <strong>Entrée</strong></p>
+                            </div>
+                            <div class="text-sm text-gray-700">
+                                <p>• Premier élément</p>
+                                <p>• Deuxième élément</p>
+                                <p>• Troisième élément</p>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-white border-2 border-blue-300 p-5 rounded-lg">
+                            <h3 class="text-lg font-bold text-blue-900 mb-3">1. Liste Numérotée</h3>
+                            <div class="bg-blue-50 p-4 rounded mb-3">
+                                <p class="text-sm mb-2">Tapez <strong>1.</strong> + espace + texte</p>
+                                <p class="text-sm">Puis appuyez sur <strong>Entrée</strong></p>
+                            </div>
+                            <div class="text-sm text-gray-700">
+                                <p>1. Premier élément</p>
+                                <p>2. Deuxième élément</p>
+                                <p>3. Troisième élément</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-green-50 border-2 border-green-300 p-5 rounded-lg">
+                        <h3 class="text-lg font-bold text-green-900 mb-3">📝 À partir d'un texte existant</h3>
+                        <ol class="space-y-2 text-sm text-gray-700">
+                            <li>1. Sélectionnez le texte à convertir</li>
+                            <li>2. Cliquez sur <strong>Accueil</strong></li>
+                            <li>3. Choisissez l'icône Puces ou Numérotation</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4">
+                        <p class="text-sm text-yellow-900"><strong>⏹️ Terminer :</strong> Appuyez deux fois sur Entrée pour quitter la liste.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: En-tête et pied de page -->
+            <div class="slide" id="slide-12">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">En-tête, Pied de Page et Numérotation</h2>
+                <div class="space-y-6">
+                    <div class="bg-gradient-to-r from-indigo-100 to-indigo-200 p-6 rounded-lg">
+                        <p class="text-lg text-gray-800">📑 Ajoutez des informations qui apparaissent sur toutes les pages de votre document</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-white border-2 border-blue-300 p-5 rounded-lg text-center">
+                            <div class="text-4xl mb-3">🔝</div>
+                            <h4 class="font-bold text-blue-900 mb-2">En-tête</h4>
+                            <p class="text-sm text-gray-600">Haut de page</p>
+                            <p class="text-xs text-gray-500 mt-2">Titre, logo, date...</p>
+                        </div>
+                        
+                        <div class="bg-white border-2 border-green-300 p-5 rounded-lg text-center">
+                            <div class="text-4xl mb-3">🔢</div>
+                            <h4 class="font-bold text-green-900 mb-2">Numéro de page</h4>
+                            <p class="text-sm text-gray-600">Position variable</p>
+                            <p class="text-xs text-gray-500 mt-2">En haut, en bas, à gauche, à droite...</p>
+                        </div>
+                        
+                        <div class="bg-white border-2 border-purple-300 p-5 rounded-lg text-center">
+                            <div class="text-4xl mb-3">🔽</div>
+                            <h4 class="font-bold text-purple-900 mb-2">Pied de page</h4>
+                            <p class="text-sm text-gray-600">Bas de page</p>
+                            <p class="text-xs text-gray-500 mt-2">Auteur, page, contact...</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-blue-50 border-l-4 border-blue-500 p-4">
+                        <p class="font-semibold text-blue-900 mb-2">📍 Comment faire ?</p>
+                        <p class="text-sm text-gray-700">Onglet <strong>Insertion</strong> → Sélectionnez En-tête / Pied de page / Numéro de page</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 13: Enregistrer et imprimer -->
+            <div class="slide" id="slide-13">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6">Enregistrer et Imprimer</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-green-50 border-2 border-green-400 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-green-900 mb-4">💾 Enregistrer</h3>
+                        <ol class="space-y-2 text-sm">
+                            <li>1. <strong>Fichier</strong> → Enregistrer sous</li>
+                            <li>2. Choisir l'emplacement</li>
+                            <li>3. Sélectionner le format (DOCX, PDF...)</li>
+                            <li>4. Cliquer sur Enregistrer</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="bg-blue-50 border-2 border-blue-400 p-6 rounded-lg">
+                        <h3 class="text-xl font-bold text-blue-900 mb-4">🖨️ Imprimer</h3>
+                        <ol class="space-y-2 text-sm">
+                            <li>1. <strong>Fichier</strong> → Imprimer</li>
+                            <li>2. Aperçu à droite</li>
+                            <li>3. Configuration à gauche</li>
+                            <li>4. Cliquer sur Imprimer</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Résumé -->
+            <div class="slide" id="slide-14">
+                <h2 class="text-3xl font-bold text-blue-900 mb-6 text-center">📚 Résumé</h2>
+                <div class="space-y-3">
+                    <div class="bg-gradient-to-r from-blue-500 to-blue-600 text-white p-4 rounded-lg">
+                        <p>✓ Création de contenu textuel et multimédia</p>
+                    </div>
+                    <div class="bg-gradient-to-r from-green-500 to-green-600 text-white p-4 rounded-lg">
+                        <p>✓ Logiciels : Word, Writer, LibreOffice</p>
+                    </div>
+                    <div class="bg-gradient-to-r from-purple-500 to-purple-600 text-white p-4 rounded-lg">
+                        <p>✓ Mise en forme, tableaux, illustrations</p>
+                    </div>
+                    <div class="bg-gradient-to-r from-orange-500 to-orange-600 text-white p-4 rounded-lg">
+                        <p>✓ Listes, en-têtes, pieds de page</p>
+                    </div>
+                    <div class="bg-gradient-to-r from-red-500 to-red-600 text-white p-4 rounded-lg">
+                        <p>✓ Enregistrement et impression</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="flex items-center justify-between bg-white rounded-lg shadow-lg p-4">
+            <button onclick="previousSlide()" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+                ← Précédent
+            </button>
+            
+            <div class="flex space-x-2" id="dots-container"></div>
+            
+            <button onclick="nextSlide()" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+                Suivant →
+            </button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 1;
+        const totalSlides = 14;
+
+        function createDots() {
+            const container = document.getElementById('dots-container');
+            for (let i = 1; i <= totalSlides; i++) {
+                const dot = document.createElement('div');
+                dot.className = 'nav-dot w-3 h-3 rounded-full bg-gray-300 cursor-pointer';
+                dot.onclick = () => goToSlide(i);
+                container.appendChild(dot);
+            }
+            updateDots();
+        }
+
+        function updateDots() {
+            const dots = document.querySelectorAll('.nav-dot');
+            dots.forEach((dot, index) => {
+                if (index + 1 === currentSlide) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+        }
+
+        function showSlide(n) {
+            const slides = document.querySelectorAll('.slide');
+            slides.forEach(slide => slide.classList.remove('active'));
+            
+            if (n > totalSlides) currentSlide = 1;
+            if (n < 1) currentSlide = totalSlides;
+            
+            document.getElementById(`slide-${currentSlide}`).classList.add('active');
+            updateDots();
+        }
+
+        function nextSlide() {
+            currentSlide++;
+            if (currentSlide > totalSlides) currentSlide = 1;
+            showSlide(currentSlide);
+        }
+
+        function previousSlide() {
+            currentSlide--;
+            if (currentSlide < 1) currentSlide = totalSlides;
+            showSlide(currentSlide);
+        }
+
+        function goToSlide(n) {
+            currentSlide = n;
+            showSlide(currentSlide);
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') nextSlide();
+            if (e.key === 'ArrowLeft') previousSlide();
+        });
+
+        // Initialize
+        createDots();
+    </script>
+</body>
+</html>
